@@ -14,7 +14,7 @@ The purpose of this repository is to:
 
 * C++
 
-**📌 About**
+**📌 About** :
 I will continuously add new LeetCode problems and their solutions to this repository as I solve them.
 
 This repository is a part of my **DSA learning journey**.
